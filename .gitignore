@@ -10,6 +10,7 @@ distribucion/
 cache/
 ejemplo/
 prueba_generada/
+demo_render/
 Pistas_Resolve_*/
 *.MP4
 *.mp4

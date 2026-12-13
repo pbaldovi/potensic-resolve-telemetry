@@ -4,7 +4,19 @@
 
 La aplicación genera los archivos **sin abrir Resolve**. Después podés importarlos en Resolve gratuito mediante el importador Lua incluido o desde la página Fusion.
 
-![Vista previa con datos sintéticos](docs/preview.png)
+[![Resultado real exportado desde Resolve: HUD y mapa sobre un vuelo de ATOM 2](docs/results/ptsc0044-0048.jpg)](https://github.com/pbaldovi/potensic-resolve-telemetry/releases/download/v0.1.0/demo-PTSC0044-0038-0100.mp4)
+
+## Resultados reales
+
+Capturas exportadas desde **DaVinci Resolve 20 gratuito**, con los gráficos generados por esta aplicación sobre el video `PTSC_0044`.
+
+**[Ver o descargar el fragmento de ejemplo (MP4, 22 segundos, 1080p)](https://github.com/pbaldovi/potensic-resolve-telemetry/releases/download/v0.1.0/demo-PTSC0044-0038-0100.mp4)** · Intervalo original **00:38–01:00**, 30 fps, H.264. Incluye el HUD y el marcador GPS animados.
+
+| 00:38 del video original | 00:59 del video original |
+| --- | --- |
+| ![Telemetría y mapa a los 38 segundos](docs/results/ptsc0044-0038.jpg) | ![Telemetría y mapa a los 59 segundos](docs/results/ptsc0044-0059.jpg) |
+
+Estas imágenes son resultados reales de Resolve. La [vista previa sintética](docs/preview.png) ilustra el diseño sobre un fondo neutro. Las capturas y el fragmento se publican con autorización del autor del vuelo; los videos completos y los SRT originales no están incluidos.
 
 ## Qué hace
 
@@ -141,7 +153,7 @@ Se espera el formato de telemetría de Potensic ATOM 2, por ejemplo:
 H:12.5m D:45m HS:0.2m/s DS:3.0m/s GPS:(1.001000,0.001000)
 ```
 
-El ejemplo y la imagen del README usan **datos sintéticos**, no un vuelo real.
+El bloque SRT anterior, las pruebas y `docs/preview.png` usan **datos sintéticos**. Las capturas de la sección «Resultados reales» y el MP4 de demostración corresponden al vuelo autorizado `PTSC_0044`.
 
 | Campo | Interpretación usada |
 | --- | --- |
