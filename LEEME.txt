@@ -1,0 +1,46 @@
+ATOM 2 / GENERADOR DE PISTAS PARA RESOLVE
+
+Abrir Generador de pistas.exe. No requiere instalar Python, ni abrir Resolve.
+
+1. Seleccionar uno o varios archivos SRT (subtítulos del dron).
+2. Mantener Automático para leer duración y FPS del MP4 con el mismo nombre.
+3. Elegir km/h o m/s.
+4. Opcional: permitir descarga de la cartografía pública de la zona en Overpass.
+   Se envía el rectángulo geográfico. No se envían los videos ni los SRT.
+   Sin marcar se utiliza el recorrido y cualquier mapa ya guardado en cache.
+5. Generar pistas y elegir la carpeta de salida.
+6. Abrir carpeta de salida. Se incluyen las instrucciones de importación.
+
+SALIDA POR VIDEO
+  _HUD.comp: altura, distancia y velocidad sobre transparencia.
+  _MAPA.comp: cartografía vectorial/recorrido y marcador GPS animado.
+  Vista_previa.png: muestra del diseño sobre fondo neutro.
+  Telemetria.csv: lecturas originales en formato tabular.
+
+SALIDA GENERAL
+  Importar_en_Resolve.lua: crea una línea de tiempo de tres pistas.
+  COMO_IMPORTAR.txt: importación automática y manual paso a paso.
+  manifest.json: duración, fotogramas, FPS, rutas y estado del mapa.
+
+Los .comp son composiciones editables de Fusion, no clips MOV/MP4 renderizados.
+Se generan completamente fuera de Resolve. Después se pueden importar desde
+la página Fusion o con el importador Lua incluido. Resolve gratuito es suficiente.
+Las composiciones no dependen de esta aplicación una vez importadas.
+
+Mantener el SRT junto al MP4 homónimo para detectar el video automáticamente.
+Sin MP4, se estima la duración con el SRT y se usa el FPS elegido (30 por defecto).
+En ese caso, importar manualmente las composiciones y comprobar su duración.
+Para videos con diferentes FPS, generar/importar cada grupo por separado.
+
+En Fusion, MapZoom > Size controla el zoom, y la escala se actualiza.
+No inventa coordenadas cuando el GPS no es válido: muestra GPS SIN SENAL.
+La altura conserva la referencia H del dron; no es elevación del terreno.
+El recorrido completo se muestra como referencia y el punto indica la posición.
+DS se usa como velocidad horizontal; HS, como velocidad vertical.
+
+Los originales no se modifican. Cada ejecución crea una carpeta nueva.
+La carpeta cache guarda cartografía para reutilizarla sin conexión.
+Datos © OpenStreetMap contributors (ODbL):
+https://www.openstreetmap.org/copyright
+
+Incluye el código fuente generador.py y las licencias de Python y Pillow.
