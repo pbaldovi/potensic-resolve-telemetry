@@ -35,6 +35,14 @@ El código fuente puede ejecutarse en otros sistemas que tengan Tkinter y Pillow
 
 ## Instalación
 
+### Windows: descargar el programa portátil
+
+1. Abrí [Releases](https://github.com/pbaldovi/potensic-resolve-telemetry/releases/latest).
+2. Descargá `potensic-resolve-telemetry-windows-x64.zip` desde Assets.
+3. Descomprimí toda la carpeta y abrí `Generador de pistas.exe`.
+
+No hace falta instalar Python ni tener Resolve abierto para generar las pistas.
+
 ### Desde el código fuente
 
 ```powershell
